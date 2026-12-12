@@ -1,0 +1,261 @@
+:root {
+  --kfc-bg: #f2f2f2;
+  --kfc-red: #f40022;
+  --kfc-red-dark: #c9001c;
+  --kfc-white: #ffffff;
+  --kfc-dark: #1f1f1f;
+  --kfc-muted: #5a5a5a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--kfc-bg);
+  color: var(--kfc-dark);
+  line-height: 1.6;
+}
+
+/* Header / Navbar */
+.kfc-navbar {
+  background-color: var(--kfc-white);
+  border-top: 4px solid var(--kfc-red);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.kfc-brand-text {
+  color: var(--kfc-red);
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.kfc-nav-link {
+  color: var(--kfc-dark);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.kfc-nav-link:hover,
+.kfc-nav-link:focus,
+.kfc-nav-link.active {
+  color: var(--kfc-red);
+}
+
+/* Buttons */
+.btn-kfc {
+  background-color: var(--kfc-red);
+  border-color: var(--kfc-red);
+  color: var(--kfc-white);
+  font-weight: 700;
+  border-radius: 50px;
+  padding: 0.75rem 1.75rem;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-kfc:hover,
+.btn-kfc:focus {
+  background-color: var(--kfc-red-dark);
+  border-color: var(--kfc-red-dark);
+  color: var(--kfc-white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(244, 0, 34, 0.25);
+}
+
+.btn-kfc-outline {
+  background-color: transparent;
+  border: 2px solid var(--kfc-red);
+  color: var(--kfc-red);
+  font-weight: 700;
+  border-radius: 50px;
+  transition: all 0.2s ease;
+}
+
+.btn-kfc-outline:hover {
+  background-color: var(--kfc-red);
+  color: var(--kfc-white);
+}
+
+/* Hero Section */
+.hero-section {
+  background-color: var(--kfc-bg);
+  padding: 4.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: rgba(244, 0, 34, 0.1);
+  color: var(--kfc-red);
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  letter-spacing: 0.4px;
+}
+
+.hero-title {
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.2;
+  color: var(--kfc-dark);
+}
+
+.hero-title span {
+  color: var(--kfc-red);
+}
+
+.hero-description {
+  color: var(--kfc-muted);
+  font-size: 1.1rem;
+  max-width: 520px;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background-color: var(--kfc-white);
+  border-radius: 50%;
+  box-shadow: 0 18px 40px rgba(244, 0, 34, 0.14);
+  border: 4px solid var(--kfc-red);
+}
+
+.hero-kfc-img {
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Features / Menu Section */
+.menu-section {
+  background-color: var(--kfc-white);
+  padding: 4.5rem 0;
+}
+
+.section-heading {
+  font-weight: 800;
+  color: var(--kfc-dark);
+}
+
+.section-divider {
+  width: 64px;
+  height: 4px;
+  background-color: var(--kfc-red);
+  margin: 0.75rem auto 1rem;
+  border-radius: 2px;
+}
+
+.product-card {
+  background-color: var(--kfc-bg);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 1.25rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+  border-color: rgba(244, 0, 34, 0.3);
+}
+
+.product-img-box {
+  position: relative;
+  background-color: var(--kfc-white);
+  padding: 1.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 220px;
+}
+
+.product-featured-badge {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  background-color: var(--kfc-red);
+  color: var(--kfc-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 50px;
+  letter-spacing: 0.3px;
+}
+
+.product-category-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--kfc-muted);
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 0.2rem 0.65rem;
+  border-radius: 50px;
+}
+
+.category-filter-btn {
+  background-color: var(--kfc-bg);
+  color: var(--kfc-dark);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50px;
+  padding: 0.45rem 1.15rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.category-filter-btn:hover {
+  border-color: var(--kfc-red);
+  color: var(--kfc-red);
+}
+
+.category-filter-btn.active {
+  background-color: var(--kfc-red);
+  border-color: var(--kfc-red);
+  color: var(--kfc-white);
+  box-shadow: 0 6px 16px rgba(244, 0, 34, 0.22);
+}
+
+.product-img-box img {
+  max-height: 180px;
+  width: auto;
+  transition: transform 0.25s ease;
+}
+
+.product-card:hover .product-img-box img {
+  transform: scale(1.05);
+}
+
+.product-price {
+  color: var(--kfc-red);
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+/* Footer */
+.kfc-footer {
+  background-color: var(--kfc-red);
+  color: var(--kfc-white);
+}
+
+.kfc-footer a {
+  color: var(--kfc-white);
+  text-decoration: none;
+  opacity: 0.92;
+  transition: opacity 0.2s ease;
+}
+
+.kfc-footer a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.kfc-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+}

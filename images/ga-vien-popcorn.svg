@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Gà viên Popcorn">
+  <defs>
+    <linearGradient id="popGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffc14d"/>
+      <stop offset="100%" stop-color="#cc6a14"/>
+    </linearGradient>
+    <linearGradient id="popBox" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4001d"/>
+      <stop offset="50%" stop-color="#f40022"/>
+      <stop offset="100%" stop-color="#bd001a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="198" rx="68" ry="10" fill="#000000" opacity="0.1"/>
+  <!-- Popcorn Chicken Bites Pile -->
+  <g stroke="#994b0c" stroke-width="1.8">
+    <circle cx="108" cy="82" r="16" fill="url(#popGrad)"/>
+    <circle cx="136" cy="72" r="18" fill="url(#popGrad)"/>
+    <circle cx="168" cy="80" r="16" fill="url(#popGrad)"/>
+    <circle cx="122" cy="56" r="14" fill="url(#popGrad)"/>
+    <circle cx="152" cy="54" r="15" fill="url(#popGrad)"/>
+    <circle cx="138" cy="40" r="13" fill="url(#popGrad)"/>
+    <circle cx="96" cy="96" r="14" fill="url(#popGrad)"/>
+    <circle cx="182" cy="96" r="14" fill="url(#popGrad)"/>
+    <circle cx="124" cy="94" r="16" fill="url(#popGrad)"/>
+    <circle cx="156" cy="94" r="16" fill="url(#popGrad)"/>
+  </g>
+  <!-- Crispy highlights -->
+  <circle cx="132" cy="36" r="3" fill="#ffe194"/>
+  <circle cx="150" cy="50" r="3" fill="#ffe194"/>
+  <circle cx="118" cy="54" r="2.8" fill="#ffe194"/>
+  <circle cx="166" cy="76" r="3" fill="#ffe194"/>
+  <!-- Box -->
+  <path d="M84,96 L196,96 L180,192 C179,196 175,198 171,198 L109,198 C105,198 101,196 100,192 Z" fill="url(#popBox)"/>
+  <polygon points="104,96 118,96 120,198 108,198" fill="#ffffff"/>
+  <polygon points="162,96 176,96 172,198 160,198" fill="#ffffff"/>
+  <rect x="102" y="132" width="76" height="28" rx="6" fill="#ffffff"/>
+  <text x="140" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="12" fill="#f40022">POPCORN</text>
+</svg>

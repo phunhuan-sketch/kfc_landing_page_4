@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Khoai tây nghiền KFC">
+  <defs>
+    <linearGradient id="gravyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9e5a2b"/>
+      <stop offset="100%" stop-color="#613010"/>
+    </linearGradient>
+    <linearGradient id="cupRed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4001d"/>
+      <stop offset="50%" stop-color="#f40022"/>
+      <stop offset="100%" stop-color="#bd001a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="196" rx="68" ry="10" fill="#000000" opacity="0.1"/>
+  <!-- Mashed Potato Mound -->
+  <path d="M84,104 C84,66 112,50 140,50 C168,50 196,66 196,104 Z" fill="#fff3cf" stroke="#ebd7a7" stroke-width="2"/>
+  <circle cx="114" cy="76" r="18" fill="#fff6db"/>
+  <circle cx="164" cy="78" r="16" fill="#fff6db"/>
+  <circle cx="140" cy="64" r="20" fill="#fff8e3"/>
+  <!-- Gravy Topping -->
+  <path d="M108,74 C122,62 158,62 172,74 C180,82 174,94 164,90 C156,87 154,102 144,100 C134,98 134,86 124,90 C114,94 102,84 108,74 Z" fill="url(#gravyGrad)"/>
+  <path d="M126,72 C136,68 148,68 156,73" fill="none" stroke="#c7834e" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <!-- Bowl -->
+  <path d="M76,100 L204,100 L188,186 C186,193 180,196 174,196 L106,196 C100,196 94,193 92,186 Z" fill="url(#cupRed)"/>
+  <rect x="70" y="94" width="140" height="12" rx="6" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="108" y="132" width="64" height="28" rx="6" fill="#ffffff"/>
+  <text x="140" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#f40022">MASH</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Burger Tôm KFC">
+  <defs>
+    <linearGradient id="shrimpBun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9c36b"/>
+      <stop offset="100%" stop-color="#dc8e36"/>
+    </linearGradient>
+    <linearGradient id="shrimpPatty" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff9933"/>
+      <stop offset="50%" stop-color="#ffb84d"/>
+      <stop offset="100%" stop-color="#e67e22"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="196" rx="82" ry="12" fill="#000000" opacity="0.1"/>
+  <!-- Bottom Bun -->
+  <path d="M70,156 L210,156 L210,172 C210,184 196,190 140,190 C84,190 70,184 70,172 Z" fill="url(#shrimpBun)" stroke="#b86c1f" stroke-width="2"/>
+  <!-- Golden Crispy Shrimp Patty -->
+  <rect x="64" y="128" width="152" height="30" rx="14" fill="url(#shrimpPatty)" stroke="#b35900" stroke-width="2"/>
+  <!-- Pink shrimp flecks -->
+  <circle cx="96" cy="143" r="4" fill="#ff7675"/>
+  <circle cx="138" cy="142" r="4.5" fill="#ff7675"/>
+  <circle cx="178" cy="144" r="4" fill="#ff7675"/>
+  <!-- Tartar / Creamy Sauce -->
+  <path d="M72,122 Q104,132 140,122 T208,122 L208,130 L72,130 Z" fill="#fff8dc"/>
+  <!-- Shredded Lettuce -->
+  <path d="M66,118 Q90,106 114,118 T166,118 T214,118 L210,126 L70,126 Z" fill="#66bb6a" stroke="#388e3c" stroke-width="1.5"/>
+  <!-- Top Bun -->
+  <path d="M68,114 C68,66 102,48 140,48 C178,48 212,66 212,114 Z" fill="url(#shrimpBun)" stroke="#b86c1f" stroke-width="2"/>
+  <!-- Gloss highlight -->
+  <path d="M98,74 C112,62 138,58 164,66" fill="none" stroke="#ffe5b4" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+</svg>

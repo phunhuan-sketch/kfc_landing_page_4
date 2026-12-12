@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Burger Zinger KFC">
+  <defs>
+    <linearGradient id="bunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7b756"/>
+      <stop offset="100%" stop-color="#d9822b"/>
+    </linearGradient>
+    <linearGradient id="zingerFillet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e05a1b"/>
+      <stop offset="50%" stop-color="#f27a24"/>
+      <stop offset="100%" stop-color="#c44510"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="196" rx="84" ry="12" fill="#000000" opacity="0.1"/>
+  <!-- Bottom Bun -->
+  <path d="M68,156 L212,156 L212,172 C212,184 198,190 140,190 C82,190 68,184 68,172 Z" fill="url(#bunGrad)" stroke="#b36217" stroke-width="2"/>
+  <!-- Crispy Spicy Chicken Fillet -->
+  <rect x="58" y="126" width="164" height="34" rx="16" fill="url(#zingerFillet)" stroke="#8c2d08" stroke-width="2"/>
+  <circle cx="90" cy="142" r="3" fill="#ffd166" opacity="0.7"/>
+  <circle cx="135" cy="146" r="3" fill="#8c2d08" opacity="0.45"/>
+  <circle cx="182" cy="140" r="3" fill="#ffd166" opacity="0.7"/>
+  <!-- Lettuce -->
+  <path d="M62,126 Q82,110 102,124 T142,122 T182,124 T218,126 L214,134 L66,134 Z" fill="#4caf50" stroke="#2e7d32" stroke-width="1.5"/>
+  <!-- Mayo Layer -->
+  <path d="M74,116 Q106,126 140,116 T206,116 L206,124 L74,124 Z" fill="#fff9e6"/>
+  <!-- Top Bun -->
+  <path d="M66,116 C66,64 100,44 140,44 C180,44 214,64 214,116 Z" fill="url(#bunGrad)" stroke="#b36217" stroke-width="2"/>
+  <!-- Sesame Seeds -->
+  <g fill="#fff5d6">
+    <ellipse cx="106" cy="74" rx="5" ry="2.5" transform="rotate(-20 106 74)"/>
+    <ellipse cx="132" cy="64" rx="5" ry="2.5" transform="rotate(8 132 64)"/>
+    <ellipse cx="162" cy="70" rx="5" ry="2.5" transform="rotate(20 162 70)"/>
+    <ellipse cx="122" cy="88" rx="5" ry="2.5" transform="rotate(-8 122 88)"/>
+    <ellipse cx="152" cy="88" rx="5" ry="2.5" transform="rotate(14 152 88)"/>
+    <ellipse cx="182" cy="92" rx="4.5" ry="2.2" transform="rotate(28 182 92)"/>
+    <ellipse cx="96" cy="94" rx="4.5" ry="2.2" transform="rotate(-25 96 94)"/>
+  </g>
+</svg>

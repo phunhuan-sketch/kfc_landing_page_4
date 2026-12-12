@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="3 Cánh gà Hot Wings">
+  <defs>
+    <linearGradient id="wingGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7941d"/>
+      <stop offset="100%" stop-color="#bd3811"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="196" rx="82" ry="11" fill="#000000" opacity="0.1"/>
+  <!-- Red Paper Boat Tray -->
+  <path d="M62,130 L218,130 L198,190 C196,195 191,197 186,197 L94,197 C89,197 84,195 82,190 Z" fill="#f40022"/>
+  <polygon points="94,130 112,130 116,197 102,197" fill="#ffffff" opacity="0.95"/>
+  <polygon points="168,130 186,130 178,197 164,197" fill="#ffffff" opacity="0.95"/>
+  <!-- Wing 1 (Left) -->
+  <g transform="translate(96, 108) rotate(-25)">
+    <path d="M-36,4 C-34,-18 -10,-26 12,-18 C28,-12 40,2 34,16 C28,28 6,24 -12,22 C-28,20 -38,16 -36,4 Z" fill="url(#wingGrad)" stroke="#8c2508" stroke-width="2"/>
+    <circle cx="-10" cy="-4" r="2.5" fill="#ffd166" opacity="0.75"/>
+    <circle cx="12" cy="4" r="2.2" fill="#8c2508" opacity="0.45"/>
+  </g>
+  <!-- Wing 2 (Right) -->
+  <g transform="translate(184, 108) rotate(24)">
+    <path d="M-36,4 C-34,-18 -10,-26 12,-18 C28,-12 40,2 34,16 C28,28 6,24 -12,22 C-28,20 -38,16 -36,4 Z" fill="url(#wingGrad)" stroke="#8c2508" stroke-width="2"/>
+    <circle cx="-6" cy="2" r="2.5" fill="#ffd166" opacity="0.75"/>
+    <circle cx="14" cy="-2" r="2.2" fill="#8c2508" opacity="0.45"/>
+  </g>
+  <!-- Wing 3 (Top Center) -->
+  <g transform="translate(140, 82) rotate(-6)">
+    <path d="M-40,4 C-38,-20 -12,-28 14,-20 C32,-14 44,2 38,18 C32,30 8,26 -14,24 C-32,22 -42,18 -40,4 Z" fill="url(#wingGrad)" stroke="#8c2508" stroke-width="2"/>
+    <circle cx="-14" cy="-4" r="3" fill="#ffd166" opacity="0.8"/>
+    <circle cx="10" cy="6" r="2.5" fill="#8c2508" opacity="0.45"/>
+    <circle cx="22" cy="-2" r="2.5" fill="#ffd166" opacity="0.8"/>
+  </g>
+  <!-- Badge -->
+  <rect x="108" y="148" width="64" height="28" rx="6" fill="#ffffff"/>
+  <text x="140" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#f40022">3 WINGS</text>
+</svg>

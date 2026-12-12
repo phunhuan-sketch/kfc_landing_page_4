@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Bánh trứng nướng KFC">
+  <defs>
+    <linearGradient id="crustGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2b866"/>
+      <stop offset="100%" stop-color="#b86b20"/>
+    </linearGradient>
+    <radialGradient id="custardGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffeb85"/>
+      <stop offset="70%" stop-color="#f5b82e"/>
+      <stop offset="100%" stop-color="#d48817"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="140" cy="192" rx="86" ry="12" fill="#000000" opacity="0.1"/>
+  <!-- Small Plate -->
+  <ellipse cx="140" cy="166" rx="88" ry="26" fill="#ffffff" stroke="#e0e0e0" stroke-width="3"/>
+  <!-- Back Tart -->
+  <g transform="translate(174, 114) scale(0.78)">
+    <path d="M-54,0 L54,0 L42,46 C40,52 34,56 26,56 L-26,56 C-34,56 -40,52 -42,46 Z" fill="url(#crustGrad)" stroke="#8c4d14" stroke-width="2"/>
+    <ellipse cx="0" cy="0" rx="56" ry="24" fill="#f7c87c" stroke="#8c4d14" stroke-width="2"/>
+    <ellipse cx="0" cy="0" rx="44" ry="17" fill="url(#custardGrad)"/>
+    <ellipse cx="-10" cy="-3" rx="10" ry="4" fill="#8f450d" opacity="0.45"/>
+    <ellipse cx="16" cy="4" rx="8" ry="3.5" fill="#8f450d" opacity="0.4"/>
+  </g>
+  <!-- Front Main Egg Tart -->
+  <g transform="translate(122, 128)">
+    <path d="M-64,0 L64,0 L50,50 C48,57 40,62 30,62 L-30,62 C-40,62 -48,57 -50,50 Z" fill="url(#crustGrad)" stroke="#8c4d14" stroke-width="2.2"/>
+    <!-- Flaky pastry layers -->
+    <path d="M-56,16 C-24,26 24,26 56,16" fill="none" stroke="#ffd89b" stroke-width="2" opacity="0.7"/>
+    <path d="M-52,32 C-22,42 22,42 52,32" fill="none" stroke="#ffd89b" stroke-width="2" opacity="0.6"/>
+    <!-- Rim & Custard -->
+    <ellipse cx="0" cy="0" rx="66" ry="28" fill="#f7c87c" stroke="#8c4d14" stroke-width="2.2"/>
+    <ellipse cx="0" cy="0" rx="52" ry="20" fill="url(#custardGrad)"/>
+    <!-- Caramelized spots -->
+    <ellipse cx="-14" cy="-4" rx="14" ry="6" fill="#8f450d" opacity="0.5"/>
+    <ellipse cx="18" cy="5" rx="11" ry="4.5" fill="#8f450d" opacity="0.45"/>
+    <ellipse cx="6" cy="-9" rx="7" ry="3" fill="#703206" opacity="0.4"/>
+    <path d="M-32,4 C-18,12 10,14 28,8" fill="none" stroke="#fff6bf" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+id,name,category,price,price_label,description,image,featured,in_stock
+ga-ran,Gà rán,Gà rán,45000,45.000 VND,"Gà tươi chiên giòn bên ngoài, mềm mọng bên trong với hương vị truyền thống 11 loại gia vị đặc trưng của KFC.",images/ga-ran.svg,TRUE,TRUE
+ga-gion-cay,Gà giòn cay,Gà rán,45000,45.000 VND,"Miếng gà tẩm ướp vị cay nồng đậm đà, lớp vỏ giòn rụm vàng ươm hấp dẫn.",images/ga-gion-cay.svg,TRUE,TRUE
+ga-quay-tieu,Gà quay tiêu,Gà rán,49000,49.000 VND,"Đùi gà góc tư quay mềm thơm lừng sốt tiêu đen đậm vị, không chiên dầu.",images/ga-quay-tieu.svg,FALSE,TRUE
+canh-ga-hot-wings,3 Cánh gà Hot Wings,Gà rán,54000,54.000 VND,"3 miếng cánh gà giòn cay vừa ăn, lớp da đậm đà thích hợp để nhâm nhi.",images/canh-ga-hot-wings.svg,FALSE,TRUE
+ga-vien-popcorn,Gà viên Popcorn (Vừa),Thức ăn nhẹ,39000,39.000 VND,"Những viên thịt ức gà tẩm bột chiên giòn rụm, tiện lợi và thơm ngon.",images/ga-vien-popcorn.svg,FALSE,TRUE
+khoai-tay-chien,Khoai tây chiên,Thức ăn nhẹ,25000,25.000 VND,"Khoai tây cắt lát vàng giòn nóng hổi, thơm bùi hấp dẫn, thích hợp dùng kèm gà rán.",images/khoai-tay-chien.svg,TRUE,TRUE
+khoai-tay-nghien,Khoai tây nghiền,Thức ăn nhẹ,22000,22.000 VND,Khoai tây nghiền mịn béo ngậy rưới sốt Gravy đặc trưng của KFC.,images/khoai-tay-nghien.svg,FALSE,TRUE
+salad-hat,Salad hạt,Thức ăn nhẹ,35000,35.000 VND,"Rau xanh tươi mát trộn cùng bắp ngọt, cà chua bi và sốt mayonnaise chua ngọt.",images/salad-hat.svg,FALSE,TRUE
+burger-zinger,Burger Zinger,Burger - Cơm,55000,55.000 VND,"Bánh mì kẹp phi lê ức gà giòn cay kích thước lớn, rau xà lách tươi và sốt mayonnaise.",images/burger-zinger.svg,TRUE,TRUE
+burger-tom,Burger Tôm,Burger - Cơm,46000,46.000 VND,Bánh burger kẹp nhân tôm chiên giòn rụm hòa quyện cùng sốt béo ngậy.,images/burger-tom.svg,FALSE,TRUE
+com-ga-quay-tieu,Cơm gà quay tiêu,Burger - Cơm,48000,48.000 VND,Cơm trắng dẻo thơm ăn kèm đùi gà quay tiêu đậm đà và rau trộn tươi ngon.,images/com-ga-quay-tieu.svg,FALSE,TRUE
+combo-ga-ran-1-nguoi,Combo Gà rán 1 người,Combo,89000,89.000 VND,"Gồm 2 miếng gà rán, 1 phần khoai tây chiên vừa và 1 ly Pepsi mát lạnh.",images/combo-ga-ran-1-nguoi.svg,TRUE,TRUE
+combo-nhom-3-nguoi,Combo Nhóm 3 người,Combo,219000,219.000 VND,"Gồm 5 miếng gà rán, 1 phần gà viên Popcorn, 2 khoai tây chiên vừa và 3 ly Pepsi.",images/combo-nhom-3-nguoi.svg,TRUE,TRUE
+pepsi,Pepsi,Thức uống & Tráng miệng,10000,10.000 VND/ly,"Nước ngọt có ga mát lạnh sảng khoái, giải nhiệt tức thì cho bữa ăn nhanh trọn vẹn.",images/pepsi.svg,TRUE,TRUE
+banh-trung-tart,Bánh trứng nướng,Thức uống & Tráng miệng,18000,18.000 VND,Vỏ bánh ngàn lớp giòn tan ôm trọn nhân kem trứng nướng thơm béo tan chảy.,images/banh-trung-tart.svg,FALSE,TRUE
+kem-sundare,kem-sundare,Thức uống & Tráng miệng,50000,50.000 VND/ly,Vỏ bánh ngàn lớp giòn tan ôm trọn nhân kem trứng nướng thơm béo tan chảy.,FALSE,TRUE
+côca cola,côca cola,Thức uống & Tráng miệng,10000,10.000 VND/ly,"Nước ngọt có ga mát lạnh sảng khoái, giải nhiệt tức thì cho bữa ăn nhanh trọn vẹn.",images/côca cola.svg,TRUE,TRUE
+spri tê,spri tê,Thức uống & Tráng miệng,10000,10.000 VND/ly,"Nước ngọt có ga mát lạnh sảng khoái, giải nhiệt tức thì cho bữa ăn nhanh trọn vẹn.",images/côca cola.svg,TRUE,TRUE

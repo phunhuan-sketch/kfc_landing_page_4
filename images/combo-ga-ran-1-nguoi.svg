@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Combo Gà rán 1 người">
+  <defs>
+    <linearGradient id="c1Chicken" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6a83b"/>
+      <stop offset="100%" stop-color="#c86416"/>
+    </linearGradient>
+    <linearGradient id="c1Pepsi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#004b93"/>
+      <stop offset="100%" stop-color="#005cb4"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="196" rx="96" ry="12" fill="#000000" opacity="0.1"/>
+  <!-- Pepsi Cup (Right Back) -->
+  <g transform="translate(178, 34)">
+    <path d="M36,36 L46,4 L64,0" fill="none" stroke="#f40022" stroke-width="5" stroke-linecap="round"/>
+    <path d="M4,42 L64,42 L56,144 C55,148 52,150 48,150 L20,150 C16,150 13,148 12,144 Z" fill="url(#c1Pepsi)"/>
+    <rect x="0" y="36" width="68" height="8" rx="4" fill="#ffffff" stroke="#d5d5d5" stroke-width="1.5"/>
+    <circle cx="34" cy="92" r="15" fill="#ffffff"/>
+    <path d="M20,90 C28,82 40,82 48,90 L48,96 C38,92 28,96 20,96 Z" fill="#f40022"/>
+  </g>
+  <!-- Fries (Left Back) -->
+  <g transform="translate(36, 72)">
+    <rect x="14" y="0" width="9" height="44" rx="3" fill="#ffd54f" stroke="#d18412" stroke-width="1"/>
+    <rect x="26" y="-8" width="9" height="52" rx="3" fill="#ffe066" stroke="#d18412" stroke-width="1"/>
+    <rect x="38" y="-4" width="9" height="48" rx="3" fill="#ffd54f" stroke="#d18412" stroke-width="1"/>
+    <rect x="50" y="2" width="9" height="42" rx="3" fill="#ffe066" stroke="#d18412" stroke-width="1"/>
+    <path d="M6,34 C24,42 50,42 68,34 L58,112 L16,112 Z" fill="#f40022"/>
+    <rect x="22" y="64" width="30" height="14" rx="4" fill="#ffffff"/>
+  </g>
+  <!-- Center Chicken Box (2 pieces) -->
+  <g transform="translate(96, 86)">
+    <g transform="translate(26, 20) rotate(-18)">
+      <path d="M-20,6 C-22,-14 -12,-22 0,-22 C12,-22 22,-14 20,6 C18,22 10,28 0,28 C-10,28 -18,22 -20,6 Z" fill="url(#c1Chicken)" stroke="#9e470c" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(64, 20) rotate(18)">
+      <path d="M-20,6 C-22,-14 -12,-22 0,-22 C12,-22 22,-14 20,6 C18,22 10,28 0,28 C-10,28 -18,22 -20,6 Z" fill="url(#c1Chicken)" stroke="#9e470c" stroke-width="1.8"/>
+    </g>
+    <path d="M0,30 L90,30 L80,104 C79,108 75,110 71,110 L19,110 C15,110 11,108 10,104 Z" fill="#f40022"/>
+    <polygon points="14,30 26,30 28,110 18,110" fill="#ffffff"/>
+    <polygon points="64,30 76,30 72,110 62,110" fill="#ffffff"/>
+    <rect x="14" y="56" width="62" height="24" rx="6" fill="#ffffff"/>
+    <text x="45" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#f40022">COMBO 1</text>
+  </g>
+</svg>

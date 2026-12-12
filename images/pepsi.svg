@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Pepsi mát lạnh">
+  <defs>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#004b93"/>
+      <stop offset="50%" stop-color="#005cb4"/>
+      <stop offset="100%" stop-color="#003c78"/>
+    </linearGradient>
+    <clipPath id="globeClip">
+      <circle cx="140" cy="134" r="28"/>
+    </clipPath>
+  </defs>
+  <!-- Soft shadow -->
+  <ellipse cx="140" cy="198" rx="54" ry="9" fill="#000000" opacity="0.1"/>
+  <!-- Straw -->
+  <path d="M152,70 L166,22 L192,16" fill="none" stroke="#f40022" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M152,70 L166,22 L192,16" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cup Body -->
+  <path d="M92,78 L188,78 L174,192 C173,196 170,198 166,198 L114,198 C110,198 107,196 106,192 Z" fill="url(#cupGrad)"/>
+  <!-- Lid -->
+  <path d="M84,74 C84,65 92,62 102,62 L178,62 C188,62 196,65 196,74 Z" fill="#f2f2f2" stroke="#d5d5d5" stroke-width="2"/>
+  <rect x="82" y="72" width="116" height="9" rx="4.5" fill="#ffffff" stroke="#d5d5d5" stroke-width="2"/>
+  <!-- Pepsi Globe -->
+  <circle cx="140" cy="134" r="30" fill="#ffffff"/>
+  <g clip-path="url(#globeClip)">
+    <rect x="110" y="104" width="60" height="60" fill="#004b93"/>
+    <path d="M108,112 C125,102 155,102 172,118 L172,134 C150,126 128,136 108,144 Z" fill="#f40022"/>
+    <path d="M108,136 C128,132 150,124 172,126 L172,138 C152,138 130,148 108,150 Z" fill="#ffffff"/>
+  </g>
+  <!-- Brand label -->
+  <text x="140" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#ffffff" letter-spacing="1.5">PEPSI</text>
+</svg>

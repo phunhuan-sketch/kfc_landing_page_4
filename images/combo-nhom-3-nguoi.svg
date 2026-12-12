@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Combo Nhóm 3 người">
+  <defs>
+    <linearGradient id="c3Chicken" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6a83b"/>
+      <stop offset="100%" stop-color="#c86416"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="198" rx="106" ry="12" fill="#000000" opacity="0.1"/>
+  <!-- 3 Pepsi Cups in Background -->
+  <g transform="translate(26, 54)">
+    <rect x="0" y="24" width="44" height="92" rx="6" fill="#004b93"/>
+    <rect x="-2" y="20" width="48" height="7" rx="3" fill="#ffffff" stroke="#d5d5d5"/>
+    <circle cx="22" cy="68" r="10" fill="#ffffff"/>
+  </g>
+  <g transform="translate(208, 54)">
+    <rect x="0" y="24" width="44" height="92" rx="6" fill="#005cb4"/>
+    <rect x="-2" y="20" width="48" height="7" rx="3" fill="#ffffff" stroke="#d5d5d5"/>
+    <circle cx="22" cy="68" r="10" fill="#ffffff"/>
+  </g>
+  <!-- Fries Left -->
+  <g transform="translate(46, 108)">
+    <rect x="8" y="-16" width="8" height="32" rx="3" fill="#ffd54f" stroke="#d18412" stroke-width="1"/>
+    <rect x="18" y="-22" width="8" height="38" rx="3" fill="#ffe066" stroke="#d18412" stroke-width="1"/>
+    <rect x="28" y="-18" width="8" height="34" rx="3" fill="#ffd54f" stroke="#d18412" stroke-width="1"/>
+    <path d="M0,12 L46,12 L40,84 L6,84 Z" fill="#d9001e"/>
+  </g>
+  <!-- Fries Right -->
+  <g transform="translate(188, 108)">
+    <rect x="8" y="-16" width="8" height="32" rx="3" fill="#ffd54f" stroke="#d18412" stroke-width="1"/>
+    <rect x="18" y="-22" width="8" height="38" rx="3" fill="#ffe066" stroke="#d18412" stroke-width="1"/>
+    <rect x="28" y="-18" width="8" height="34" rx="3" fill="#ffd54f" stroke="#d18412" stroke-width="1"/>
+    <path d="M0,12 L46,12 L40,84 L6,84 Z" fill="#d9001e"/>
+  </g>
+  <!-- Big Party Chicken Bucket Center -->
+  <g transform="translate(80, 32)">
+    <circle cx="32" cy="48" r="22" fill="url(#c3Chicken)" stroke="#9e470c" stroke-width="2"/>
+    <circle cx="60" cy="36" r="24" fill="url(#c3Chicken)" stroke="#9e470c" stroke-width="2"/>
+    <circle cx="88" cy="48" r="22" fill="url(#c3Chicken)" stroke="#9e470c" stroke-width="2"/>
+    <circle cx="46" cy="56" r="20" fill="url(#c3Chicken)" stroke="#9e470c" stroke-width="2"/>
+    <circle cx="74" cy="56" r="20" fill="url(#c3Chicken)" stroke="#9e470c" stroke-width="2"/>
+    <path d="M4,62 L116,62 L102,158 C101,163 96,166 91,166 L29,166 C24,166 19,163 18,158 Z" fill="#f40022"/>
+    <polygon points="20,62 36,62 40,166 26,166" fill="#ffffff"/>
+    <polygon points="84,62 100,62 94,166 80,166" fill="#ffffff"/>
+    <rect x="0" y="56" width="120" height="12" rx="6" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+    <rect x="22" y="98" width="76" height="30" rx="8" fill="#ffffff"/>
+    <text x="60" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#f40022">COMBO 3</text>
+  </g>
+</svg>

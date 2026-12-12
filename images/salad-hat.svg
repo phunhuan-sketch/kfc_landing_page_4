@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Salad hạt KFC">
+  <ellipse cx="140" cy="196" rx="72" ry="10" fill="#000000" opacity="0.1"/>
+  <!-- Lettuce Leaves -->
+  <circle cx="102" cy="96" r="24" fill="#43a047"/>
+  <circle cx="140" cy="84" r="28" fill="#66bb6a"/>
+  <circle cx="178" cy="96" r="24" fill="#4caf50"/>
+  <circle cx="122" cy="100" r="22" fill="#81c784"/>
+  <circle cx="160" cy="100" r="22" fill="#81c784"/>
+  <!-- Cherry Tomatoes -->
+  <circle cx="114" cy="88" r="9" fill="#f40022"/>
+  <circle cx="111" cy="85" r="2.5" fill="#ff8a80"/>
+  <circle cx="166" cy="88" r="9" fill="#f40022"/>
+  <circle cx="163" cy="85" r="2.5" fill="#ff8a80"/>
+  <!-- Sweet Corn & Seeds -->
+  <g fill="#ffd54f" stroke="#e0a800" stroke-width="1">
+    <circle cx="132" cy="78" r="4.5"/>
+    <circle cx="144" cy="74" r="4.5"/>
+    <circle cx="152" cy="84" r="4.5"/>
+    <circle cx="138" cy="90" r="4.5"/>
+    <circle cx="124" cy="94" r="4.5"/>
+    <circle cx="148" cy="96" r="4.5"/>
+  </g>
+  <!-- Mayo Drizzle -->
+  <path d="M104,96 Q120,84 136,94 T172,92" fill="none" stroke="#fff9e6" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bowl -->
+  <path d="M74,106 L206,106 L190,186 C188,193 182,196 175,196 L105,196 C98,196 92,193 90,186 Z" fill="#ffffff" stroke="#e0e0e0" stroke-width="2.5"/>
+  <path d="M80,136 L200,136 L194,166 L86,166 Z" fill="#f40022"/>
+  <text x="140" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="14" fill="#ffffff">SALAD</text>
+</svg>

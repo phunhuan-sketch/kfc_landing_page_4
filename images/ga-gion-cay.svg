@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" role="img" aria-label="Gà giòn cay KFC">
+  <defs>
+    <linearGradient id="spicyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b2b"/>
+      <stop offset="100%" stop-color="#b8240c"/>
+    </linearGradient>
+    <linearGradient id="spicyBucket" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c4001b"/>
+      <stop offset="50%" stop-color="#f40022"/>
+      <stop offset="100%" stop-color="#a80017"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="198" rx="78" ry="11" fill="#000000" opacity="0.1"/>
+  <!-- Spicy Drumstick Left -->
+  <g transform="translate(95, 76) rotate(-20)">
+    <rect x="-7" y="-36" width="14" height="30" rx="6" fill="#fff5e6" stroke="#d9c6b0" stroke-width="2"/>
+    <circle cx="-5" cy="-36" r="6" fill="#fff5e6" stroke="#d9c6b0" stroke-width="2"/>
+    <circle cx="5" cy="-36" r="6" fill="#fff5e6" stroke="#d9c6b0" stroke-width="2"/>
+    <path d="M-24,8 C-26,-16 -14,-28 0,-28 C14,-28 26,-16 24,8 C22,26 12,34 0,34 C-12,34 -22,26 -24,8 Z" fill="url(#spicyGrad)" stroke="#7f1606" stroke-width="2"/>
+    <circle cx="-8" cy="-2" r="3" fill="#ffd166" opacity="0.7"/>
+    <circle cx="9" cy="7" r="2.5" fill="#7f1606" opacity="0.5"/>
+  </g>
+  <!-- Spicy Drumstick Right -->
+  <g transform="translate(185, 76) rotate(22)">
+    <rect x="-7" y="-36" width="14" height="30" rx="6" fill="#fff5e6" stroke="#d9c6b0" stroke-width="2"/>
+    <circle cx="-5" cy="-36" r="6" fill="#fff5e6" stroke="#d9c6b0" stroke-width="2"/>
+    <circle cx="5" cy="-36" r="6" fill="#fff5e6" stroke="#d9c6b0" stroke-width="2"/>
+    <path d="M-24,8 C-26,-16 -14,-28 0,-28 C14,-28 26,-16 24,8 C22,26 12,34 0,34 C-12,34 -22,26 -24,8 Z" fill="url(#spicyGrad)" stroke="#7f1606" stroke-width="2"/>
+    <circle cx="-6" cy="4" r="2.5" fill="#ffd166" opacity="0.7"/>
+  </g>
+  <!-- Center Crispy Piece -->
+  <g transform="translate(140, 64)">
+    <path d="M-30,10 C-34,-18 -18,-34 0,-34 C18,-34 34,-18 30,10 C28,30 16,38 0,38 C-16,38 -28,30 -30,10 Z" fill="url(#spicyGrad)" stroke="#7f1606" stroke-width="2"/>
+    <circle cx="-11" cy="-8" r="3.5" fill="#ffd166" opacity="0.75"/>
+    <circle cx="11" cy="5" r="3" fill="#7f1606" opacity="0.45"/>
+    <circle cx="0" cy="14" r="2.5" fill="#ff9f1c" opacity="0.8"/>
+  </g>
+  <!-- Chili Flame Accent -->
+  <path d="M214,34 C222,44 226,56 218,66 C210,74 198,70 198,60 C198,53 204,49 205,44 C209,47 211,50 212,53 C215,47 216,40 214,34 Z" fill="#f40022"/>
+  <path d="M212,48 C216,54 217,61 212,65 C208,68 204,65 204,61 C204,57 209,54 212,48 Z" fill="#ffb703"/>
+  <!-- Box -->
+  <path d="M76,88 L204,88 L188,192 C187,196 183,198 179,198 L101,198 C97,198 93,196 92,192 Z" fill="url(#spicyBucket)"/>
+  <rect x="70" y="82" width="140" height="12" rx="6" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="104" y="124" width="72" height="30" rx="8" fill="#ffffff"/>
+  <text x="140" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="14" fill="#f40022">HOT</text>
+</svg>
